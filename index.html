@@ -101,7 +101,7 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
 </main>
 <footer>202612河內之旅・祝旅途愉快 🇻🇳</footer>
 <script>
-const souv=["越南草帽巧克力（老城區紀念品店或機場找）","越南咖啡","VIFON 越南河粉泡麵（便宜袋裝、不要肉塊）","Hao Hao 好好泡麵","MAROU 巧克力（Maison Marou）","肉鬆脆餅乾 ⚠️只能當地吃、不能帶回台灣","Star Kitchen 法棍小餅乾","金龍綠豆糕（欣靜要）","帶皮腰果（給爸媽）","Go! 芒果乾（舅媽要）＋帶皮腰果","Top Coco 椰子餅","Tipo 雞蛋餅乾（原味）","Top Fudge 芒果軟糖"];
+const souv=["斗笠造型巧克力（超市找，找不到沒關係，巧克力以 MAROU 為主）","越南咖啡（可留意 Nonla 斗笠咖啡）","VIFON 越南河粉泡麵（便宜袋裝、不要肉塊）","Hao Hao 好好泡麵","MAROU 巧克力（Maison Marou）","肉鬆脆餅乾 ⚠️只能當地吃、不能帶回台灣","Star Kitchen 法棍小餅乾","金龍綠豆糕（欣靜要）","帶皮腰果（給爸媽）","Go! 芒果乾（舅媽要）＋帶皮腰果","Top Coco 椰子餅","Tipo 雞蛋餅乾（原味）","Top Fudge 芒果軟糖"];
 const todos=["護照＋e-visa 核准信印出／存手機","登機證存好（JX715 已報到）","eSIM 已安裝，抵達河內再開啟","紅圍巾＋帽子（12/26–27 冷、船上風大）","洋蔥式穿搭＋防風外套","現金／信用卡，Spa 付現 ₫980,000","12/27 16:00–20:00 看下龍灣接送確認","12/28 晚看寧平 Messenger 接送確認","12/29 晚辦 JX716 線上報到"];
 function render(id,items,key){const el=document.getElementById(id);const saved=JSON.parse(localStorage.getItem(key)||"[]");
 items.forEach((t,i)=>{const l=document.createElement("label");l.className="chk";const c=document.createElement("input");c.type="checkbox";c.checked=!!saved[i];
